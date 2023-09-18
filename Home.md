@@ -78,7 +78,8 @@
 # 8. Git Branch 戦略
 ```markdown
 
-# 
+# main
+# topic
 
 ```
 ---
