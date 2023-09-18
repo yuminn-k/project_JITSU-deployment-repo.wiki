@@ -16,12 +16,12 @@
 ---
 <br>
 
-# 3. 気にしていたとこ
+# 2. 気にしていたとこ
 
 ---
 <br>
 
-# 4. 機能
+# 3. 機能
 1. **ログイン・会員登録**
     - ログイン・会員登録の詳細な仕様と使用方法
 2. **マイページ**
@@ -32,23 +32,23 @@
 ---
 <br>
 
-# 5. Figma試案
+# 4. Figma試案
 
 ---
 <br>
 
-# 6. ERD設計
+# 5. ERD設計
 
 
 ---
 <br>
 
-# 7. プロジェクト構造
+# 6. プロジェクト構造
 
 ---
 <br>
 
-# 8. 技術スタック
+# 7. 技術スタック
 
 ### フロントエンド
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -75,7 +75,7 @@
 ---
 <br>
 
-# 9. Git Branch 戦略
+# 8. Git Branch 戦略
 ```markdown
 
 # 
@@ -84,7 +84,7 @@
 ---
 <br>
 
-# 10. Commit Message コンベンション
+# 9. Commit Message コンベンション
 ```markdown
 
 # ✨ feat : 新機能のコミット
@@ -103,7 +103,7 @@
 
 ```
 
-# 11. API文書
+# 10. API文書
 
 ```markdown
 ```
