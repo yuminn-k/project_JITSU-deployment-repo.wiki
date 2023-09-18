@@ -76,6 +76,7 @@
 <br>
 
 # 8. Git Branch 戦略
+`Github Flow`を使いました。
 ```markdown
 
 # main
