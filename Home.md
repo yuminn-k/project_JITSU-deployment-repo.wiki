@@ -1,22 +1,27 @@
-Welcome to the project_JITSU-deployment-repo wiki!
+# 🎌 [JITSU]()
 
-# ホーム (Home)
+<div align="center" style="display:flex;">
+    <img src="https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/a4660686-e589-46e7-bc75-221ccc3547a6" width="100" alt="logo"/>
+</div>
 
-このページは'勉強したい分野の単語を学習できるようにランダムで出せるサービス、JITSU'に関する全体的な情報を提供します。
-ユーザーの傾向に合った単語を学習することができます。
-
-## プロジェクト概要
-
-(프로젝트의 개요와 목적 설명)
-
-## サービスの特徴
-
-(서비스의 핵심 기능과 특징 요약)
+> Japanese It Terms suggestion for U❗
 
 ---
+<br>
 
-# 機能 (Features)
+# 1. サービス紹介
+> このページは'勉強したい分野の単語を学習できるようにランダムで出せるサービス、JITSU'に関する全体的な情報を提供します。  
+ユーザーの傾向に合った単語を学習することができます。
 
+---
+<br>
+
+# 3. 気にしていたとこ
+
+---
+<br>
+
+# 4. 機能
 1. **ログイン・会員登録**
     - ログイン・会員登録の詳細な仕様と使用方法
 2. **マイページ**
@@ -24,73 +29,81 @@ Welcome to the project_JITSU-deployment-repo wiki!
 3. **単語カード**
     - 単語カード의 상세 스펙과 사용 방법 
 
-# 技術スタック (Technology Stack)
+---
+<br>
 
+# 5. Figma試案
+
+---
+<br>
+
+# 6. ERD設計
+
+
+---
+<br>
+
+# 7. プロジェクト構造
+
+---
+<br>
+
+# 8. 技術スタック
+
+### フロントエンド
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
+
+### バックエンド
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 設定方法
+### 配布
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+> +AWS EC2
+> AWS S3
 
-1. 설정 스텝 1 설명
-2. 설정 스텝 2 설명
-3. ...
-
+### コラボレーションツール
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ---
+<br>
 
-# 使用方法 (Usage)
+# 9. Git Branch 戦略
+```markdown
 
-서비스의 기능별 사용 방법을 상세하게 설명합니다.
+# 
 
-(기능별 사용 방법 작성, 가능하면 이미지나 GIF 포함)
-
-1. **ログイン・会員登録を行います。**
-2. **学習したいテーマを選びます。**
-3. **単語学習を始めます。**
-4. **分析できたデータはマイページで確認できます。**
-
+```
 ---
+<br>
 
-# APIドキュメント (API Documentation)
+# 10. Commit Message コンベンション
+```markdown
 
-(API 엔드포인트와 그것들이 어떻게 작동하는지에 대한 상세한 정보 제공)
-    
----
+# ✨ feat : 新機能のコミット
+# 🐛 fix : バグ修正のためのコミット
+# 👷 build : ビルド関連ファイル修正のコミット
+# 🔨 chore : その他細かい修正のコミット(その他変更)
+# 💚 ci : CI関連設定修正のコミット
+# 📝 docs : ドキュメント修正のコミット
+# 💄 style : UIスタイルに関するコミット
+# 🎨 refactor : コードのリファクタリングに対するコミット
+# ✅ test : テストコードの修正に対するコミット
+# 🎉 init : プロジェクト開始のコミット
+# 🔖 release: リリースへのコミット
+# ➕ plus : add dependency
+# ➖ minus : remove dependency
 
-# FAQs 
+```
 
-자주 묻는 질문과 그에 대한 답변을 모아둡니다.
+# 11. API文書
 
-Q: 単語のデータはどこから貰っていますか?
-A: 現在、次のウェブサイトから情報を取得しています：[分野別用語辞典 ソフトウェア： - IT用語辞典バイナリ](https://www.sophia-it.com/word-category/ソフトウェア)
-
-Q: 질문 2?
-A: 답변 2
-    
-...
-
----
-
-# 開発者ガイド (Developer Guide) 
-
-코드 구조, 주요 컴포넌트, 테스트 실행 방법 등 개발 관련 내용을 다룹니다.
-
-...
-
----
-
-# トラブルシューティング(Troubleshooting) 
-
-알려진 문제와 해결책을 정리해 두세요.
-    
-...
-
----
-
-# お問い合わせ(Contact Information) 
-
-질문 및 피드백 받기 위한 연락처 정보.
-
-# ライセンス (License) 
-
-(ライセンス 정보 입력)
+```markdown
+```
