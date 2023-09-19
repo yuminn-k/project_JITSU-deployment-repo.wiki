@@ -38,7 +38,7 @@
 <br>
 
 # 5. ERD設計
-
+![db](https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/00e9914c-4101-44bc-aa30-4dedde0dc2be)
 
 ---
 <br>
