@@ -1,7 +1,7 @@
 # 🎌 [JITSU]()
 
 <div align="center" style="display:flex;">
-    <img src="https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/a4660686-e589-46e7-bc75-221ccc3547a6" width="100" alt="logo"/>
+    <img src="https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/11b4d485-23f6-40bf-b69f-10e28ffe86f5" width="100" alt="logo"/>
 </div>
 
 > Japanese It Terms suggestion for U❗
