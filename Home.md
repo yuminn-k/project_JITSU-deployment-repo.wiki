@@ -32,18 +32,22 @@
 ---
 <br>
 
-# 4. Figma試案
-
----
-<br>
-
-# 5. ERD設計
+# 4. ERD設計
 ![db](https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/00e9914c-4101-44bc-aa30-4dedde0dc2be)
 
 ---
 <br>
 
-# 6. プロジェクト構造
+# 5. プロジェクト構造
+
+![github-actions 2cdb6f463c2dceb257a8467aef632381](https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/46d15d16-bd2c-4357-8c7f-dbc925711e35)
+
+---
+<br>
+
+# 6. サービスの流れ
+
+![스크린샷 2023-11-16 오전 1 45 46](https://github.com/yuminn-k/project_JITSU-deployment-repo/assets/55650732/63364f94-8a6b-4dee-adb2-6fabd3bfe38b)
 
 ---
 <br>
@@ -54,12 +58,12 @@
 ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
+<!-- 
 ### 配布
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-> +AWS EC2
-> AWS S3
+ -->
 
 ### コラボレーションツール
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
